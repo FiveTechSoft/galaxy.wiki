@@ -1,0 +1,1 @@
+[Galaxy english podcast](https://huggingface.co/datasets/fivetech/galaxy/resolve/main/Galaxy%20Programming%20Language%20english.wav?download=true)
