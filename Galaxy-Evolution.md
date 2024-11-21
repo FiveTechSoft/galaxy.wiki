@@ -60,3 +60,29 @@ void mutateNode(GalacticNode& node) {
         }
     }
 }
+```
+
+### 3. Crossover
+Crossover combines attributes from two parent nodes to create a new "offspring" node. This can be done by blending their activation value, data, or connection weights.
+
+```cpp
+// Crossover function that combines properties from two parent nodes
+GalacticNode crossover(const GalacticNode& parent1, const GalacticNode& parent2) {
+    GalacticNode offspring;
+
+    // Mix attributes (e.g., activation_value) from both parents
+    offspring.activation_value = (parent1.activation_value + parent2.activation_value) / 2;
+    
+    // Inherit connections randomly from both parents
+    if (rand() % 2) {
+        offspring.links = parent1.links;
+    } else {
+        offspring.links = parent2.links;
+    }
+
+    // Inherit some random mutations as well
+    mutateNode(offspring);
+    
+    return offspring;
+}
+```
