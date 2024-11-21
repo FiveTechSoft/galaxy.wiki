@@ -11,3 +11,17 @@ Ideal for simulations that require multiscale interactions, such as cellular bio
 ## Mathematical and Visual Elegance:
 Fractal structures bring both efficiency and beauty, reflecting natural systems like galaxies, plants, and the Mandelbrot set itself.
 
+## Relation to the Mandelbrot Set
+The Mandelbrot set is self-referential, where each point can generate a complete fractal when zoomed in. This relates to Galaxy’s structure in several ways:
+
+### Scale Similarity:
+Each node could be a miniature version of the entire galaxy.
+
+### Infinite Processes:
+Like the Mandelbrot set, Galaxy could support iterative processes where each level of sub-galaxies is dynamically generated based on parameters.
+
+### Evolution Across Scales:
+
+Sub-galaxies inherit or mutate traits from their parent node.
+Larger galaxies influence the overall system behavior.
+
