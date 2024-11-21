@@ -15,3 +15,10 @@ In the CTMU, everything in the universe is interconnected through a holistic str
 ## Key Parallels:
 Golden Ratio (PHI): The use of the Golden Ratio in Galaxy for structuring the nodes can be compared to the idea of natural, mathematical patterns governing the structure of reality as posited by the CTMU. The Golden Ratio’s role in structuring nodes and their relationships could be viewed as an attempt to encode the underlying order of the universe.
 Natural Mathematical Patterns: The Fibonacci sequence and the Golden Ratio could be seen as models for describing the universal properties of the CTMU, where these natural patterns provide a framework for how the universe processes information.
+
+# 3. Information Processing
+The CTMU posits that reality is essentially a self-simulating language, where every part of the universe can be seen as a piece of information that processes and represents itself. Similarly, Galaxy’s approach to nodes that evolve and propagate data could be viewed as an analogy for how information is processed in the universe. In Galaxy, nodes can propagate data and evolve through specific criteria, much like how reality processes information and adapts according to the rules defined by the CTMU.
+
+## Key Parallels:
+Data Propagation and Adaptation: The data propagation method in Galaxy could represent how information flows and evolves through the system, akin to how information in the CTMU is thought to process itself. Nodes in Galaxy would interact, evolve, and adapt, similarly to how information in the universe continually reconfigures and updates itself.
+Evolving Systems: The idea of evolution in Galaxy could be directly related to the idea of adaptive information in the CTMU. As the universe itself evolves and adapts to its own conditions, the Galaxy system could evolve its structure and behavior, mimicking this self-organizing and self-replicating aspect of reality.
