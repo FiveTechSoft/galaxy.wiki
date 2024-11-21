@@ -35,3 +35,27 @@ float calculateFitness(GalacticNode& node) {
     // or the strength of connections it has to other nodes.
     return node.activation_value * node.link_count;  // Example fitness metric
 }
+
+### 2. Mutation
+Mutation introduces randomness into the system by modifying node properties such as activation values, connection weights, or even node data.
+
+```cpp
+// Mutation function to randomly alter node properties
+void mutateNode(GalacticNode& node) {
+    // Randomly change activation value
+    node.activation_value += (rand() % 10 - 5) * 0.1;  // Random mutation within a range
+    
+    // Randomly add or remove connections
+    if (rand() % 2) {
+        // Add new connection
+        GalacticNode* newNode = getRandomNode();  // Assuming we have a function to get random nodes
+        connectNodes(node, *newNode);
+    } else {
+        // Remove a random connection
+        if (node.link_count > 0) {
+            int index = rand() % node.link_count;
+            node.links.erase(node.links.begin() + index);  // Remove connection
+            node.link_count--;
+        }
+    }
+}
