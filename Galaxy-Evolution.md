@@ -35,6 +35,7 @@ float calculateFitness(GalacticNode& node) {
     // or the strength of connections it has to other nodes.
     return node.activation_value * node.link_count;  // Example fitness metric
 }
+```
 
 ### 2. Mutation
 Mutation introduces randomness into the system by modifying node properties such as activation values, connection weights, or even node data.
