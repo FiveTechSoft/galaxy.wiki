@@ -86,3 +86,19 @@ GalacticNode crossover(const GalacticNode& parent1, const GalacticNode& parent2)
     return offspring;
 }
 ```
+
+### 4. Selection
+Selection determines which nodes continue to exist in the system based on their fitness. We could implement various selection strategies, such as roulette-wheel selection, tournament selection, or elitism.
+
+```cpp
+// Selection function: Selects the best nodes based on fitness
+void selectBestNodes(std::vector<GalacticNode>& nodes, int populationSize) {
+    // Sort nodes by fitness (descending order)
+    std::sort(nodes.begin(), nodes.end(), [](const GalacticNode& a, const GalacticNode& b) {
+        return calculateFitness(a) > calculateFitness(b);
+    });
+
+    // Keep only the top nodes
+    nodes.resize(populationSize);
+}
+```
