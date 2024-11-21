@@ -102,3 +102,36 @@ void selectBestNodes(std::vector<GalacticNode>& nodes, int populationSize) {
     nodes.resize(populationSize);
 }
 ```
+
+### 5. Evolution Method
+The evolution method could simulate an entire generation cycle, including selection, mutation, crossover, and fitness evaluation.
+
+```cpp
+// Evolution process: Run a generation of evolution
+void evolveGalaxy(std::vector<GalacticNode>& galaxy, int populationSize) {
+    // Step 1: Evaluate fitness of all nodes
+    for (auto& node : galaxy) {
+        node.fitness = calculateFitness(node);
+    }
+
+    // Step 2: Select the best nodes based on fitness
+    selectBestNodes(galaxy, populationSize);
+
+    // Step 3: Perform crossover and mutation to create new nodes
+    std::vector<GalacticNode> newGeneration;
+    while (newGeneration.size() < populationSize) {
+        // Randomly select parents for crossover
+        GalacticNode& parent1 = galaxy[rand() % galaxy.size()];
+        GalacticNode& parent2 = galaxy[rand() % galaxy.size()];
+
+        // Create an offspring through crossover
+        GalacticNode offspring = crossover(parent1, parent2);
+
+        // Add the offspring to the new generation
+        newGeneration.push_back(offspring);
+    }
+
+    // Step 4: Replace old generation with the new one
+    galaxy = newGeneration;
+}
+```
